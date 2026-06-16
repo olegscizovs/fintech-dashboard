@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+pnpm-store/
+
+# Local binary wrappers
+node-bin
+pnpm-real
+node
+
+# Next.js build output
+.next/
+out/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# TypeScript build info
+tsconfig.tsbuildinfo
+
+# Mutable data files (local JSON database)
+src/lib/transactions-db.json
+src/lib/transactions-db-test.json
+src/lib/notes-db.json
+
+# Debug logs
+npm-debug.log*
+pnpm-debug.log*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# SWC cache
+.swc/

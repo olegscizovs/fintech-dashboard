@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0d0d0e;
+  --card-bg: rgba(22, 22, 26, 0.65);
+  --card-border: rgba(212, 175, 55, 0.12);
+  --accent-gold: #e5c158;
+  --accent-red: #ea4335;
+}
+
+body {
+  background-color: var(--background);
+  color: #f3f4f6;
+  font-family: 'Outfit', 'Inter', system-ui, -apple-system, sans-serif;
+  background-image: 
+    radial-gradient(at 0% 0%, rgba(229, 193, 88, 0.08) 0px, transparent 50%),
+    radial-gradient(at 100% 100%, rgba(234, 67, 53, 0.05) 0px, transparent 50%);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+.glass-panel {
+  background: var(--card-bg);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--card-border);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.6);
+}
+
+.glass-panel-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-panel-hover:hover {
+  border-color: rgba(229, 193, 88, 0.3);
+  box-shadow: 0 12px 40px 0 rgba(229, 193, 88, 0.08);
+  transform: translateY(-2px);
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(229, 193, 88, 0.2);
+}
+
+/* Global focus styling to prevent blue browser outlines */
+*:focus-visible {
+  outline: 2px solid var(--accent-gold) !important;
+  outline-offset: 2px !important;
+}
+
+/* Normalize disabled buttons across browsers (especially Firefox) */
+button:disabled {
+  background-color: rgba(39, 39, 42, 0.6) !important; /* styled dark zinc background */
+  background-image: none !important;
+  color: #71717a !important; /* muted zinc text */
+  opacity: 0.5 !important;
+  cursor: not-allowed !important;
+  border-color: rgba(255, 255, 255, 0.05) !important;
+  box-shadow: none !important;
+}
